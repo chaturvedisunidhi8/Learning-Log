@@ -63,4 +63,5 @@ In simple words we can say that Connecting responses to real,verified sources.
 It is an open-source Python framework developed by Stanford NLP researchers for building and optimizing applications powered by Large Language Models (LLMs).
 Instead of manually writing, modifying, and experimenting with prompts, DSPy allows you to program LLMs rather than prompt them manually.
 It can automatically optimize prompts and, in supported configurations, model weights to improve performance against a defined evaluation metric.
-
+<H3>Holidays</H3>
+Holidays is an open-source Python library that helps developers generate holiday calendars and determine whether a particular date is a holiday in a country or region.
