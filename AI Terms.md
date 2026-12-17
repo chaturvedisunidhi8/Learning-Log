@@ -65,3 +65,7 @@ Instead of manually writing, modifying, and experimenting with prompts, DSPy all
 It can automatically optimize prompts and, in supported configurations, model weights to improve performance against a defined evaluation metric.
 <H3>Holidays</H3>
 Holidays is an open-source Python library that helps developers generate holiday calendars and determine whether a particular date is a holiday in a country or region.
+
+Upstream
+
+
