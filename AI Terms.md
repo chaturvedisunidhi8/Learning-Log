@@ -68,4 +68,5 @@ Holidays is an open-source Python library that helps developers generate holiday
 
 Upstream
 
+Readme.md / Claude.md / Agents.md / Skills.md
 
