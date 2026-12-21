@@ -68,5 +68,14 @@ Holidays is an open-source Python library that helps developers generate holiday
 
 Upstream
 
-Readme.md / Claude.md / Agents.md / Skills.md
+README.md / CLAUDE.md / AGENTS.md / SKILL.md
+README.md : It is the main documentation file of a software project.It explains what the project does, how to install it, how to run it, and how to use it.
 
+CLAUDE.md :It is a special instruction file used by Claude Code.It tells Claude how to understand, modify, and work with your project.
+Think of it as giving an AI developer a set of rules before allowing it to work on your codebase.
+
+AGENTS.md :It  is a documentation and instruction convention used by various AI coding agents and tools.
+It serves a similar purpose to CLAUDE.md, but is intended to provide instructions that can be shared across compatible agents.
+
+SKILL.md :SKILL.md usually describes a particular skill that an AI agent can use to perform a specific task.
+Unlike CLAUDE.md and AGENTS.md, which generally describe project-wide instructions, skills teach an AI how to perform a particular type of work.
