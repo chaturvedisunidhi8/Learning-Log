@@ -79,3 +79,10 @@ It serves a similar purpose to CLAUDE.md, but is intended to provide instruction
 
 SKILL.md :SKILL.md usually describes a particular skill that an AI agent can use to perform a specific task.
 Unlike CLAUDE.md and AGENTS.md, which generally describe project-wide instructions, skills teach an AI how to perform a particular type of work.
+
+<h3>AI Agents</h3>
+An AI Agent is a software system that uses AI to perceive information, make decisions, and perform specific actions to achieve a particular goal.
+It generally receives an input, processes it, and takes an action based on predefined instructions, rules, or an AI model
+
+<h3>Agentic AI</h3>
+Agentic AI refers to an AI system or approach in which AI agents can autonomously plan, reason, make decisions, use tools, and execute multiple steps to achieve a high-level goal.
